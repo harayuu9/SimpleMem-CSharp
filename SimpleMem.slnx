@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="src/SimpleMem.SlackCollector/SimpleMem.SlackCollector.csproj" />
   <Project Path="src/SimpleMem/SimpleMem.csproj" />
   <Project Path="src/SimpleMem.Console/SimpleMem.Console.csproj" />
   <Project Path="tests/SimpleMem.Tests.E2E/SimpleMem.Tests.E2E.csproj" />
